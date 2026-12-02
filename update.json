@@ -1,19 +1,13 @@
 {
-    "version": "0.18.13",
-    "download_url": "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.13/Blastfall-Windows.zip",
-    "schema": 1,
-    "notes": [
-        "Introduced the completely redesigned Kiln Duelist Wizard with improved animations and baked cloth movement",
-        "Reworked all five arenas with improved environments, materials and visual effects",
-        "Redesigned the menus, player setup, arena selection and in-game HUD",
-        "Improved fireball aiming, spellcasting, movement and knockback presentation",
-        "Added improved combat audio, visual feedback and trajectory previews",
-        "Significantly improved first-use performance and reduced gameplay stuttering",
-        "Improved multiplayer reliability, prediction and connection handling",
-        "Focused the initial release on four-player Wizard combat; additional heroes are temporarily disabled"
-    ],
-    "protocol": 14,
-    "size_bytes": 106695618,
-    "minimum_multiplayer_version": "0.18.13",
-    "sha256": "30dcdcc062f148e56ef348478de75978e50865eba51bafb782fd86563ae6da3f"
+  "version": "0.18.13",
+  "download_url": "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.13/Blastfall-Windows.zip",
+  "schema": 1,
+  "notes": [
+    "R9.1 with the Kiln Duelist Wizard, Mesa first-impact preparation and lobby departure reliability fixes.",
+    "This Windows package supports updates from 0.18.11 and uses the normal Blastfall user profile."
+  ],
+  "protocol": 14,
+  "size_bytes": 109059749,
+  "minimum_multiplayer_version": "0.18.13",
+  "sha256": "d0fcce433efd785123cfa0d27680b097c2a85d634088cda343541df10935258b"
 }
