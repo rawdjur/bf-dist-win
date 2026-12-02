@@ -1,17 +1,19 @@
 {
-    "version":  "0.18.11",
-    "download_url":  "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.11/Blastfall-Windows.zip",
-    "schema":  1,
-    "notes":  [
-                  "Added Free, Follow, and Locked camera options with improved controller-friendly movement",
-                  "Added a clearer hero ability HUD and reorganized Settings",
-                  "Added Low, Medium, and High graphics presets plus performance diagnostics",
-                  "Improved Highrise bot navigation, crowd behavior, and directional online aim",
-                  "Simplified Brawler controls; Home Run now returns eligible incoming projectiles",
-                  "Numerous UI, control, and network fixes"
-              ],
-    "protocol":  11,
-    "size_bytes":  163329505,
-    "minimum_multiplayer_version":  "0.18.9",
-    "sha256":  "68daed14ce21a0cd75df5f103a08ad4336c57a2003c283219029cb54b4b9ff60"
+    "version": "0.18.13",
+    "download_url": "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.13/Blastfall-Windows.zip",
+    "schema": 1,
+    "notes": [
+        "Introduced the completely redesigned Kiln Duelist Wizard with improved animations and baked cloth movement",
+        "Reworked all five arenas with improved environments, materials and visual effects",
+        "Redesigned the menus, player setup, arena selection and in-game HUD",
+        "Improved fireball aiming, spellcasting, movement and knockback presentation",
+        "Added improved combat audio, visual feedback and trajectory previews",
+        "Significantly improved first-use performance and reduced gameplay stuttering",
+        "Improved multiplayer reliability, prediction and connection handling",
+        "Focused the initial release on four-player Wizard combat; additional heroes are temporarily disabled"
+    ],
+    "protocol": 14,
+    "size_bytes": 106695618,
+    "minimum_multiplayer_version": "0.18.13",
+    "sha256": "30dcdcc062f148e56ef348478de75978e50865eba51bafb782fd86563ae6da3f"
 }
