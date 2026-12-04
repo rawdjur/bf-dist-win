@@ -3,10 +3,12 @@
     "download_url":  "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.20/Blastfall-Windows.zip",
     "schema":  1,
     "notes":  [
-                  "Wizard fireballs now fly horizontally and dive at the distance you set.",
-                  "Adjust range with the wheel, shoulder buttons, or configurable number-key presets.",
-                  "The primary cooldown is one second. Rebound launches secondary fireballs from primary blasts.",
-                  "Closed beta access requires an individual key. Previously verified players can play offline during short outages."
+                  "Fireballs fly flat and dive at your chosen range. The primary cooldown is one second, and Rebound launches smaller fireballs.",
+                  "Play Free-for-All, 2v2 Team Battle, Stock Battle, Team Stock, Knockout Race, or Team Knockout Race.",
+                  "Choose Classic Match, Arena Tour, Grand Tournament, or Endless. Save custom presets and rematch with the same group.",
+                  "Build your Wizard with Power Surge, Augment Draft, and Carryover. Try Chaos Party, Sudden Death, and Overload.",
+                  "Check standings mid-round, switch between survivors while spectating, and see clearer round rules and respawn cues.",
+                  "0.18.13 fixed Mesa's first meteor-impact hitch and simultaneous lobby departures. Experimental Linux x86-64 remains available."
               ],
     "protocol":  20,
     "size_bytes":  109335492,
