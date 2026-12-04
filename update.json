@@ -1,17 +1,15 @@
 {
-    "version":  "0.18.19",
-    "download_url":  "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.19/Blastfall-Windows.zip",
+    "version":  "0.18.20",
+    "download_url":  "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.20/Blastfall-Windows.zip",
     "schema":  1,
     "notes":  [
-                  "Choose quick matches, arena tours, tournaments, or Endless from a preset-first setup.",
-                  "Play six combat modes, from Free-for-All to Team Stock and timed Team Knockout Race.",
-                  "Build upgrades through Power Surge, Augment Draft, or the pickups you keep in Carryover.",
-                  "Try Chaos Party round conditions, Sudden Death, and fully upgraded Overload openings.",
-                  "Race has a recommended opening and clearer scoring, with Original rules available in Custom Match.",
-                  "Review clearer team results, grants, and respawn cues while keeping your group for the next match."
+                  "Wizard fireballs now fly horizontally and dive at the distance you set.",
+                  "Adjust range with the wheel, shoulder buttons, or configurable number-key presets.",
+                  "The primary cooldown is one second. Rebound launches secondary fireballs from primary blasts.",
+                  "Closed beta access requires an individual key. Previously verified players can play offline during short outages."
               ],
-    "protocol":  19,
-    "size_bytes":  109245043,
-    "minimum_multiplayer_version":  "0.18.18",
-    "sha256":  "90bc1e7b850f7568da69a36703da2255a1a512d84ef6f5ad5e56ed49e98eee17"
+    "protocol":  20,
+    "size_bytes":  109335492,
+    "minimum_multiplayer_version":  "0.18.20",
+    "sha256":  "3c6f0fc9067e466a9ecf5210bf4dc2307f5c2f532eda18f12ec351a8a35a6deb"
 }
