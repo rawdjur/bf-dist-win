@@ -1,17 +1,17 @@
 {
-    "version":  "0.18.20",
-    "download_url":  "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.20/Blastfall-Windows.zip",
-    "schema":  1,
-    "notes":  [
-                  "Fireballs fly flat and dive at your chosen range. The primary cooldown is one second, and Rebound launches smaller fireballs.",
-                  "Play Free-for-All, 2v2 Team Battle, Stock Battle, Team Stock, Knockout Race, or Team Knockout Race.",
-                  "Choose Classic Match, Arena Tour, Grand Tournament, or Endless. Save custom presets and rematch with the same group.",
-                  "Build your Wizard with Power Surge, Augment Draft, and Carryover. Try Chaos Party, Sudden Death, and Overload.",
-                  "Check standings mid-round, switch between survivors while spectating, and see clearer round rules and respawn cues.",
-                  "0.18.13 fixed Mesa's first meteor-impact hitch and simultaneous lobby departures. Experimental Linux x86-64 remains available."
-              ],
-    "protocol":  20,
-    "size_bytes":  109335492,
-    "minimum_multiplayer_version":  "0.18.20",
-    "sha256":  "3c6f0fc9067e466a9ecf5210bf4dc2307f5c2f532eda18f12ec351a8a35a6deb"
+  "version": "0.18.20",
+  "download_url": "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.20/Blastfall-Windows-M7.1.zip",
+  "schema": 1,
+  "notes": [
+    "Menu buttons and controller focus stay stable as match options and Range Control presets change.",
+    "Overlapping ice on Floes renders cleanly while keeping the existing platform movement and collision.",
+    "Fireballs fly flat and dive at your chosen range. The primary cooldown is one second, and Rebound launches smaller fireballs.",
+    "Play six combat modes and choose Classic Match, Arena Tour, Grand Tournament, or Endless.",
+    "Build your Wizard with Power Surge, Augment Draft, and Carryover. Try Chaos Party, Sudden Death, and Overload.",
+    "0.18.13 fixed Mesa's first meteor-impact hitch and simultaneous lobby departures."
+  ],
+  "protocol": 20,
+  "size_bytes": 109343905,
+  "minimum_multiplayer_version": "0.18.20",
+  "sha256": "bd5ea53fe21528ab259b2086ecdd1c4178cd17b4f62c7d27fabe78ce0b0f6bf1"
 }
