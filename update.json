@@ -1,17 +1,17 @@
 {
-    "version": "0.18.13",
-    "download_url": "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.13/Blastfall-Windows.zip",
-    "schema": 1,
-    "notes": [
-        "Introduced the redesigned Kiln Duelist Wizard with improved animations",
-        "Reworked all five arenas, menus and in-game HUD",
-        "Improved fireball aiming, casting and combat feedback",
-        "Reduced rendering stalls and improved multiplayer reliability",
-        "Focused the initial release on Wizard combat",
-        "Added a native Linux x86-64 distribution"
-    ],
-    "protocol": 14,
-    "size_bytes": 109059749,
-    "minimum_multiplayer_version": "0.18.13",
-    "sha256": "d0fcce433efd785123cfa0d27680b097c2a85d634088cda343541df10935258b"
+    "version":  "0.18.19",
+    "download_url":  "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.19/Blastfall-Windows.zip",
+    "schema":  1,
+    "notes":  [
+                  "Choose quick matches, arena tours, tournaments, or Endless from a preset-first setup.",
+                  "Play six combat modes, from Free-for-All to Team Stock and timed Team Knockout Race.",
+                  "Build upgrades through Power Surge, Augment Draft, or the pickups you keep in Carryover.",
+                  "Try Chaos Party round conditions, Sudden Death, and fully upgraded Overload openings.",
+                  "Race has a recommended opening and clearer scoring, with Original rules available in Custom Match.",
+                  "Review clearer team results, grants, and respawn cues while keeping your group for the next match."
+              ],
+    "protocol":  19,
+    "size_bytes":  109245043,
+    "minimum_multiplayer_version":  "0.18.18",
+    "sha256":  "90bc1e7b850f7568da69a36703da2255a1a512d84ef6f5ad5e56ed49e98eee17"
 }
