@@ -1,6 +1,6 @@
 {
-  "version": "0.18.20",
-  "download_url": "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.20/Blastfall-Windows-M7.1.zip",
+  "version": "0.18.21",
+  "download_url": "https://github.com/rawdjur/bf-dist-win/releases/download/0.18.21/Blastfall-Windows.zip",
   "schema": 1,
   "notes": [
     "Menu buttons and controller focus stay stable as match options and Range Control presets change.",
@@ -11,7 +11,7 @@
     "0.18.13 fixed Mesa's first meteor-impact hitch and simultaneous lobby departures."
   ],
   "protocol": 20,
-  "size_bytes": 109343905,
+  "size_bytes": 107625909,
   "minimum_multiplayer_version": "0.18.20",
-  "sha256": "bd5ea53fe21528ab259b2086ecdd1c4178cd17b4f62c7d27fabe78ce0b0f6bf1"
+  "sha256": "0638885b2fbc9767897ce0c2c54ce3d9c415bad5bf05aea78b11e6089053362e"
 }
